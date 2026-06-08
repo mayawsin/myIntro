@@ -7,3 +7,4 @@ I am a software developer learning:
 - Javascript
 - Python
 - Node.js
+- React Js
